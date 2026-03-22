@@ -98,7 +98,7 @@ export const getStaticProps: GetStaticProps = async () => {
       props: {
         products: [],
       },
-      revalidate: 60,
+      revalidate: 3600,
     };
   }
 
@@ -106,6 +106,6 @@ export const getStaticProps: GetStaticProps = async () => {
     props: {
       products: wooCommerceProducts.data,
     },
-    revalidate: 60, // regenerate page with new data fetch after 60 seconds
+    revalidate: 3600, // regenerate page with new data fetch after 1 hour
   };
 };
