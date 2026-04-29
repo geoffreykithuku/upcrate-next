@@ -39,7 +39,7 @@ export default function Privacy() {
               Upcrate is committed to protecting your privacy. We hereby inform
               you which personal information we collect, how we use it and what
               rights you have when using our website. COLORSPAZE LTD,
-              represented by Clemens Roosen ("Upcrate", "we" or "us") is
+              represented by Andreas Andreou ("Upcrate", "we" or "us") is
               responsible for the processing of personal data collected through
               the websites www.upcrate.art, www.upcrate.de,
               www.shop.upcrate.art.
@@ -869,7 +869,7 @@ export default function Privacy() {
               E-Mail: info@upcrate.art
               <br />
               <br />
-              Contact: Clemens Roosen
+              Contact: Andreas Andreou
             </div>
           ) : (
             <div>
@@ -879,8 +879,8 @@ export default function Privacy() {
               Upcrate verpflichtet sich, Ihre Privatsphäre zu schützen. Hiermit
               informieren wir Sie, welche personenbezogenen Daten wir erheben,
               wie wir diese verwenden und welche Rechte Sie bei der Nutzung
-              unserer Website haben. COLORSPAZE LTD, vertreten durch Clemens
-              Roosen („Upcrate“, „wir“ oder „uns“) ist verantwortlich für die
+              unserer Website haben. COLORSPAZE LTD, vertreten durch Andreas
+              Andreou („Upcrate“, „wir“ oder „uns“) ist verantwortlich für die
               Verarbeitung personenbezogener Daten, die über die Websites
               www.upcrate.art, www.upcrate.de, www.shop.upcrate.art erhoben
               werden.
@@ -1798,7 +1798,7 @@ export default function Privacy() {
               <br />
               E-Mail: info@upcrate.art
               <br />
-              Ansprechpartner: Clemens Roosen
+              Ansprechpartner: Andreas Andreou
             </div>
           )}
         </div>

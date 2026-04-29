@@ -53,7 +53,7 @@ export default function Imprint() {
           <br />
           <p>{t("pages.imprint.registration_court_label")}: Nicosia</p>
           <p>{t("pages.imprint.registration_number_label")}: HE 426598</p>
-          <p>{t("pages.imprint.director_label")}: Clemens Roosen</p>
+          <p>{t("pages.imprint.director_label")}: Andreas Andreou</p>
           <br />
           <br />
           {t("pages.imprint.shipped_and_packed_label")}
